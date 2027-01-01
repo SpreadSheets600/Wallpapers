@@ -3,7 +3,7 @@
 A wallpaper collection I actually use, curated over time, numbered in a stable order so the
 gallery, the README and the folder always agree.
 
-### `226` Images &middot; `690 MB`
+### `227` Images &middot; `694 MB`
 
 **Gallery: [spreadsheets600.github.io/Wallpapers/](https://spreadsheets600.github.io/Wallpapers/)**
 
@@ -73,7 +73,7 @@ image from this branch.
 | <a href="Wallpapers/213.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/213.webp" width="220" alt="213.png"></a> | <a href="Wallpapers/214.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/214.webp" width="220" alt="214.png"></a> | <a href="Wallpapers/215.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/215.webp" width="220" alt="215.png"></a> | <a href="Wallpapers/216.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/216.webp" width="220" alt="216.png"></a> |
 | <a href="Wallpapers/217.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/217.webp" width="220" alt="217.png"></a> | <a href="Wallpapers/218.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/218.webp" width="220" alt="218.png"></a> | <a href="Wallpapers/219.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/219.webp" width="220" alt="219.png"></a> | <a href="Wallpapers/220.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/220.webp" width="220" alt="220.png"></a> |
 | <a href="Wallpapers/221.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/221.webp" width="220" alt="221.png"></a> | <a href="Wallpapers/222.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/222.webp" width="220" alt="222.jpg"></a> | <a href="Wallpapers/223.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/223.webp" width="220" alt="223.jpg"></a> | <a href="Wallpapers/224.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/224.webp" width="220" alt="224.jpg"></a> |
-| <a href="Wallpapers/225.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/225.webp" width="220" alt="225.jpg"></a> | <a href="Wallpapers/226.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/226.webp" width="220" alt="226.png"></a> |  |  |
+| <a href="Wallpapers/225.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/225.webp" width="220" alt="225.jpg"></a> | <a href="Wallpapers/226.png"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/226.webp" width="220" alt="226.png"></a> | <a href="Wallpapers/227.jpg"><img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/gh-pages/thumbs/227.webp" width="220" alt="227.jpg"></a> |  |
 
 ## Adding Or Removing Wallpapers
 
